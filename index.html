@@ -1,23 +1,165 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <title>Home</title>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
-    <!--
-      Need a visual blank slate?
-      Remove all code in `styles.css`!
-    -->
-    <link rel="stylesheet" href="styles.css" />
-    <script type="module" src="script.js"></script>
-  </head>
-  <body>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="مدونة المدرسة السعودية للقيادة - تعلم القيادة بأمان والحصول على كل ما تحتاجه حول التدريب والاختبارات.">
+  <meta name="keywords" content="المدرسة السعودية للقيادة, تعلم القيادة, مدونة القيادة, قوانين المرور, السلامة على الطرق, شروط الاستخدام, سياسة الخصوصية">
+  <title>مدونة المدرسة السعودية للقيادة</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body {   font-family: "Tajawal", sans-serif !important;background-color: #f9f9f9; color: #333; margin: 0; padding: 0; line-height: 1.6; }
+    header, footer { background-color: #004aad; color: white; padding: 1rem 0; text-align: center; }
+    nav a { color: white; margin: 0 10px; text-decoration: none; }
+    main { max-width: 1000px; margin: 2rem auto; padding: 0 1rem; }
+ h2, h3 { color: #004aad; }
+    a.button { display: inline-block; padding: 10px 20px; background-color: #004aad; color: white; text-decoration: none; border-radius: 5px; margin-top: 1rem; }
+    footer a { color: #ffdd57; text-decoration: none; }
+    .policy { font-size: 0.9rem; margin-top: 2rem; }
+    article { background-color: white; padding: 1rem 1.5rem; margin-bottom: 1.5rem; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+    section { margin-bottom: 2rem; }
+    ul { list-style-type: disc; padding-left: 1.5rem; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>مدونة المدرسة السعودية للقيادة</h1>
     <nav>
-      <a href="/" aria-current="page">Home</a>
-      <a href="/page2.html">Other page</a>
+      <a href="#articles">المقالات</a>
+      <a href="#tips">نصائح القيادة</a>
+      <a href="#news">أخبار المرور</a>
+      <a href="#contact">تواصل معنا</a>
     </nav>
-    <main>
-      <h1>Home page</h1>
-    </main>
-  </body>
+  </header>
+
+  <main dir="rtl">
+    <!-- مقدمة -->
+    <section id="intro">
+      <h2>مرحباً بكم في مدونتنا</h2>
+      <p>تهدف مدونة المدرسة السعودية للقيادة إلى تزويد متابعينا بأحدث المعلومات حول تعلم القيادة، القوانين المرورية، وأفضل الممارسات للسلامة على الطرق. نحن ملتزمون بتقديم محتوى مفيد وآمن لجميع القراء.</p>
+    </section>
+<!-- بداية نافذة تنبيه الكوكيز -->
+<style>
+  #cookie-consent {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: #004aad;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    z-index: 9999;
+    font-family: Arial, sans-serif;
+    display: none;
+  }
+  #cookie-consent button {
+    background-color: #ffdd57;
+    color: #004aad;
+    border: none;
+    padding: 8px 15px;
+    margin-left: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  #cookie-consent a {
+    color: #ffdd57;
+    text-decoration: underline;
+  }
+</style>
+
+<div id="cookie-consent">
+  نستخدم ملفات الكوكيز لتحسين تجربتك على الموقع. 
+  <a href="/cookies.html" target="_blank">تعرف على المزيد</a>
+  <button id="accept-cookies">أوافق</button>
+</div>
+
+<script>
+  // التحقق إذا تم قبول الكوكيز سابقاً
+  if(!localStorage.getItem('cookiesAccepted')) {
+    document.getElementById('cookie-consent').style.display = 'block';
+  }
+
+  // عند الضغط على زر "أوافق"
+  document.getElementById('accept-cookies').addEventListener('click', function() {
+    localStorage.setItem('cookiesAccepted', 'true');
+    document.getElementById('cookie-consent').style.display = 'none';
+  });
+</script>
+    <!-- المقالات -->
+    <section id="articles">
+      <h2>أحدث المقالات</h2>
+
+      <article>
+        <h3>أهمية التدريب العملي للقيادة</h3>
+        <p>يعد التدريب العملي للقيادة من أهم الخطوات لتعلم القيادة بأمان والتقليل من الحوادث المرورية. تعرف على أفضل النصائح والخطوات لتصبح سائقا محترفا.</p>
+        <a href="#" class="button">قراءة المزيد</a>
+      </article>
+
+      <article>
+        <h3>قوانين المرور الجديدة في المملكة</h3>
+        <p>تابع معنا أحدث التحديثات على قوانين المرور في السعودية، وما يعنيه ذلك على السائقين الجدد وذوي الخبرة. سنشرح كل تغيير بطريقة بسيطة وسهلة الفهم.</p>
+        <a href="#" class="button">قراءة المزيد</a>
+      </article>
+
+      <article>
+        <h3>كيفية اجتياز اختبار القيادة النظري</h3>
+        <p>تعلّم أفضل الطرق للتحضير لاختبار القيادة النظري، مع أهم النصائح والمواد التعليمية لضمان النجاح من المحاولة الأولى.</p>
+        <a href="#" class="button">قراءة المزيد</a>
+      </article>
+    </section>
+
+    <!-- نصائح القيادة -->
+    <section id="tips">
+      <h2>نصائح القيادة والسلامة</h2>
+      <ul>
+        <li>تأكد من ارتداء حزام الأمان دائماً.</li>
+        <li>تجنب استخدام الهاتف أثناء القيادة.</li>
+        <li>احترام حدود السرعة المحددة على الطرق.</li>
+        <li>فحص السيارة بشكل دوري للتأكد من سلامتها.</li>
+        <li>التدريب على القيادة في مختلف الظروف الجوية.</li>
+      </ul>
+    </section>
+
+    <!-- أخبار المرور -->
+    <section id="news">
+      <h2>أخبار المرور والتحديثات</h2>
+      <article>
+        <h3>إطلاق نظام جديد للغرامات المرورية</h3>
+        <p>أعلنت إدارة المرور عن نظام جديد لإصدار الغرامات بشكل إلكتروني لتسهيل عملية المتابعة والدفع على السائقين.</p>
+        <a href="#" class="button">قراءة المزيد</a>
+      </article>
+
+      <article>
+        <h3>حملات توعية للسلامة على الطرق</h3>
+        <p>تهدف الحملات إلى رفع مستوى الوعي بين السائقين حول مخاطر القيادة المتهورة وأهمية اتباع قوانين المرور.</p>
+        <a href="#" class="button">قراءة المزيد</a>
+      </article>
+    </section>
+
+    <!-- التواصل -->
+    <section id="contact">
+      <h2>تواصل معنا</h2>
+      <p>لأي استفسار أو اقتراح، يمكنك التواصل معنا عبر البريد الإلكتروني: <a href="mailto:info@saudidrivingschool.com">info@saudidrivingschool.com</a></p>
+    </section>
+
+    <!-- السياسات -->
+    <section class="policy">
+      <h2>الشروط والسياسات</h2>
+      <ul>
+        <li><a href="/terms.html" target="_blank">الشروط والأحكام</a></li>
+        <li><a href="/privacy.html" target="_blank">سياسة الخصوصية</a></li>
+        <li><a href="/cookies.html" target="_blank">سياسة الكوكيز</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 المدرسة السعودية للقيادة. جميع الحقوق محفوظة.</p>
+    <p>روابط مهمة: <a href="/terms.html">الشروط</a> | <a href="/privacy.html">الخصوصية</a> | <a href="/cookies.html">كوكيز</a></p>
+  </footer>
+
+</body>
 </html>
